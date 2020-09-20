@@ -33,9 +33,10 @@
 ## テーブル一覧
 - users
 - relationships
+- genres
 - items
 - tags
-- taggings
+- tag_maps
 - likes
 - comments
 - rooms
