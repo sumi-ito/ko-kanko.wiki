@@ -4,6 +4,7 @@
 
 ### ユーザー側
 - ユーザー認証
+  - サブスクプラン
 - 商品
   - 登録/更新
     - タグ付け
@@ -32,6 +33,7 @@
 
 ## テーブル一覧
 - users
+- subscriptions
 - relationships
 - genres
 - items
@@ -44,6 +46,7 @@
 - messages
 - notifications
 - admins
+- orders
 
 ---
 
