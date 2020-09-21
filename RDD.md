@@ -38,6 +38,7 @@
 - relationships
 - genres
 - items
+- item_images
 - tags
 - tag_maps
 - likes
