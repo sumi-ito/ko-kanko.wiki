@@ -48,7 +48,7 @@
 - notifications
 - admins
 - orders
-- inuquiries
+- inquiries
 
 ---
 
