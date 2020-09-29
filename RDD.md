@@ -14,13 +14,16 @@
     - コメント
   - 削除
   - 一覧/検索(TOP)
+  - 処分する
+    - 邪魔/使わないっていう動機 -> 手放す、あげる、譲る、寄付
+    - もらえる、譲り受ける、おごられる、プレゼント(をもらう)、引き取る、
   - 購入
 - フォロー/フォロワー
   - 承認
 - アバウトページ
 - メッセージ
 - 通知
-  - いいね/コメント/フォロー
+  - いいね/コメント/フォロー/メッセージ
 - お問い合わせ(管理者への)
 
 ### 管理者側
@@ -34,13 +37,16 @@
 
 ## テーブル一覧
 - users
+- user_subscription_maps
 - subscriptions
 - relationships
 - genres
+  - 多階層考慮する
 - items
 - item_images
+  - 動画どうする？（エンコードとかあるから余裕があったら
 - tags
-- tag_maps
+- item_tag_maps
 - likes
 - comments
 - rooms
@@ -48,8 +54,9 @@
 - messages
 - notifications
 - admins
-- orders
 - inquiries
+- orders(もみます)
+
 
 ---
 
