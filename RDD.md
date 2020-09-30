@@ -28,7 +28,7 @@
 
 ### 管理者側
 - ジャンル登録
-  - ジャンル
+  - 多階層
 - ユーザー管理
 - 商品管理
 - タグ管理
@@ -37,14 +37,14 @@
 
 ## テーブル一覧
 - users
-- user_subscription_maps
-- subscriptions
+- user_subscription_maps(優先度低い)
+- subscriptions(優先度低い)
 - relationships
 - genres
-  - 多階層考慮する
+  - genre_trees
 - items
 - item_images
-  - 動画どうする？（エンコードとかあるから余裕があったら
+  - エンコードとかあるけど動画どうする？(優先度低い)
 - tags
 - item_tag_maps
 - likes
