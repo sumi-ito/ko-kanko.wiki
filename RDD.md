@@ -41,21 +41,22 @@
 - user_subscription_maps(優先度低い)
 - subscriptions(優先度低い)
 - relationships
-- genres
-  - genre_trees
+- genres: 商品ジャンル
+  - genre_trees: ジャンルツリー
+- statuses: 商品状態
 - items
-- item_images
+- item_images: 商品画像
   - エンコードとかあるけど動画どうする？(優先度低い)
-- tags
-- item_tag_maps
+- tags: タグ
+- item_tag_maps: 商品タグマッピング
 - likes
 - comments
-- rooms
+- rooms: メッセージ用のルーム
 - room_users
 - messages
-- notifications
+- notifications: 通知
 - admins
-- inquiries
+- inquiries: お問い合わせ
 - orders(もみます)
 
 
