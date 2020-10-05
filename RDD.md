@@ -43,7 +43,6 @@
 - relationships
 - genres: 商品ジャンル
   - genre_trees: ジャンルツリー
-- statuses: 商品状態
 - items
 - item_images: 商品画像
   - エンコードとかあるけど動画どうする？(優先度低い)
